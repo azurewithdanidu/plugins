@@ -1,0 +1,11 @@
+[
+  {
+    "name": "aws-to-azure-migrator",
+    "description": "AI-assisted AWS to Azure migration factory. 10 specialist agents + 22 skills covering the full migration pipeline.",
+    "repository": "https://github.com/azurewithdanidu/ai-assisted-aws-to-azure-migration",
+    "homepage": "https://github.com/azurewithdanidu/ai-assisted-aws-to-azure-migration",
+    "author": "azurewithdanidu",
+    "license": "MIT",
+    "keywords": ["aws", "azure", "migration", "cloud", "bicep", "agents", "devops"]
+  }
+]
